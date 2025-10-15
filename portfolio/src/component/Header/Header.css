@@ -1,0 +1,22 @@
+.hero{
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  display:flex;
+  align-items:center;
+  color: #fff;
+  position: relative;
+}
+.hero::after{
+  content:""; position:absolute; left:0; right:0; top:0; bottom:0;
+  background: rgba(0,0,0,0.2);
+}
+.hero-inner{
+  position: relative; /* فوق الـ overlay */
+  margin-left: 60px;
+}
+.hero h1{ font-size: 36px; margin:0 0 10px; }
+.hero p{ margin:0 0 20px; opacity:0.9; }
+.btn{
+  border:1px solid #fff; background:transparent; color:#fff; padding:8px 16px; cursor:pointer;
+}
